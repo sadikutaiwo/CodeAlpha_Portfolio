@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Periodic Table</title>
+	<link rel="icon" type="image/png" href="image/icons8-periodic-table-of-elements-50.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Periodic Table with Atomic Number, Symbol and Atomic Weight</h1>
+    
+    <div class="legend">
+        <div class="legend-item">
+            <div class="legend-box alkali"></div>
+            <span>Alkali metals</span>
+        </div>
+        <div class="legend-item">
+            <div class="legend-box alkaline"></div>
+            <span>Alkaline-earth metals</span>
+        </div>
+        <div class="legend-item">
+            <div class="legend-box transition"></div>
+            <span>Transition metals</span>
+        </div>
+        <div class="legend-item">
+            <div class="legend-box post-transition"></div>
+            <span>Other metals</span>
+        </div>
+        <div class="legend-item">
+            <div class="legend-box metalloid"></div>
+            <span>Metalloids</span>
+        </div>
+        <div class="legend-item">
+            <div class="legend-box halogen"></div>
+            <span>Halogens</span>
+        </div>
+        <div class="legend-item">
+            <div class="legend-box noble"></div>
+            <span>Noble gases</span>
+        </div>
+        <div class="legend-item">
+            <div class="legend-box lanthanide"></div>
+            <span>Lanthanides</span>
+        </div>
+        <div class="legend-item">
+            <div class="legend-box actinide"></div>
+            <span>Actinides</span>
+        </div>
+    </div>
+
+    <div class="table-wrapper">
+        <div class="periodic-table" id="periodicTable"></div>
+        
+        <div class="series-section">
+            <div class="series-title">Lanthanide Series</div>
+            <div class="series-grid" id="lanthanides"></div>
+        </div>
+        
+        <div class="series-section">
+            <div class="series-title">Actinide Series</div>
+            <div class="series-grid" id="actinides"></div>
+        </div>
+    </div>
+
+		<script src="script.js"></script>
+</body>
+</html>

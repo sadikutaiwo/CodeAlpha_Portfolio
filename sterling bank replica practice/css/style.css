@@ -1,0 +1,531 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            position: relative;
+            height: 100vh;
+            min-height: 600px;
+            max-height: 900px;
+        }
+
+        .carousel {
+            height: 100%;
+        }
+
+        .carousel-inner,
+        .carousel-item {
+            height: 100%;
+        }
+
+        .carousel-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .hero-content {
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 800;
+            margin-bottom: 30px;
+            line-height: 1.2;
+        }
+
+        .hero-content button {
+            background-color: #d80505;
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            border-radius: 4px;
+            font-size: 1rem;
+            cursor: pointer;
+            pointer-events: all;
+            transition: background-color 0.3s;
+        }
+
+        .hero-content button:hover {
+            background-color: #f70808;
+        }
+
+        /* Navigation */
+        nav {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 10;
+        }
+
+        nav .logo img {
+            height: 60px;
+        }
+
+        .dropdown {
+            position: relative;
+        }
+
+        .dropdown button {
+            background-color: white;
+            color: red;
+            padding: 12px 25px;
+            border-radius: 4px;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+
+        .dropdown:hover button {
+            background-color: red;
+            color: white;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            right: 0;
+            background-color: white;
+            min-width: 170px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+            border-radius: 5px;
+            margin-top: 5px;
+            z-index: 100;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+            background-color: white;
+        }
+
+        .dropdown-content a {
+            color: black;
+            padding: 12px 20px;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .dropdown-content a:hover {
+            color: red;
+        }
+
+        /* Feature Cards Section */
+        .feature-cards {
+            padding: 80px 5%;
+            background-color: #f8f9fa;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .feature-card {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.3s;
+            min-height: 350px;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .cards {
+            display: grid;
+        }
+
+        .feature-card img {
+            width: 100%;
+            height: 100%;
+            min-height: 350px;
+            object-fit: cover;
+        }
+
+        .feature-card-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 30px;
+            background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.7) 70%, transparent 100%);
+            color: white;
+        }
+
+        .feature-card h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            line-height: 1.3;
+        }
+
+        .feature-card .btn-custom {
+            display: inline-block;
+            background-color: red;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-top: 10px;
+            transition: background-color 0.3s;
+        }
+
+        .feature-card .btn-custom:hover {
+            background-color: #f70808;
+        }
+
+        .feature-card.large {
+            grid-row: span 2;
+            min-height: 720px;
+        }
+
+        .feature-card.large img {
+            min-height: 720px;
+        }
+
+        .feature-card.large .feature-card-overlay {
+            padding: 50px;
+        }
+
+        .feature-card.large h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .feature-card.large p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+
+        .onebank-logo {
+            width: 200px;
+            margin-bottom: 20px;
+        }
+
+        /* Our Businesses Section */
+        .businesses-section {
+            padding: 80px 5%;
+            background-color: #50575f;
+            color: white;
+        }
+
+        .businesses-section h2 {
+            text-align: center;
+            font-size: clamp(2rem, 4vw, 2.5rem);
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        .businesses-section > p {
+            text-align: center;
+            margin-bottom: 60px;
+            line-height: 1.6;
+        }
+
+        .business-card {
+            background-color: black;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 40px;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .business-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .business-content {
+            padding: 40px;
+        }
+
+        .business-content img {
+            width: 150px;
+            height: 65px;
+            object-fit: contain; 
+        }
+
+        .business-logo {
+            margin-bottom: 20px;
+        }
+
+        .business-content p {
+            color: #bbb7b7;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .btn-business {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background-color: red;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+
+        .btn-business.alt {
+            background-color: #bfa35a;
+        }
+
+        .btn-business:hover {
+            opacity: 0.9;
+        }
+
+        /* Subscribe Section */
+        .subscribe-section {
+            padding: 80px 5%;
+            background-color: #d5d2d2;
+        }
+
+        .subscribe-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .subscribe-text h2 {
+            color: #333;
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .subscribe-text p {
+            color: #3f3e3e;
+            line-height: 1.6;
+        }
+
+        .subscribe-form input {
+            width: 100%;
+            height: 60px;
+            border-radius: 10px;
+            border: 1px solid #333;
+            padding: 0 20px;
+            margin-bottom: 15px;
+            font-size: 1rem;
+        }
+
+        .subscribe-form button {
+            width: 100%;
+            height: 60px;
+            border-radius: 10px;
+            background-color: red;
+            color: white;
+            border: none;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .subscribe-form button:hover {
+            background-color: #c70404;
+        }
+
+        /* Impact Section */
+        .impact-section {
+            padding: 80px 5%;
+        }
+
+        .impact-section h2 {
+            text-align: center;
+            color: gray;
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            font-weight: 400;
+            margin-bottom: 50px;
+        }
+
+        .impact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .impact-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .impact-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .impact-card p {
+            color: #474646;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .impact-card button {
+            background-color: red;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .impact-card button:hover {
+            background-color: #3c3a3a;
+        }
+
+        /* Footer */
+        .footer-main {
+            background-color: #3d3b3b;
+            padding: 60px 5%;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .footer-logo img {
+            height: 80px;
+        }
+
+        .footer-content a {
+            color: #d3d1d1;
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+        }
+
+        .footer-content a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            background-color: #2d2d2d;
+            padding: 30px 5%;
+            text-align: center;
+        }
+
+        .footer-bottom-content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            color: white;
+        }
+
+        .footer-bottom img {
+            height: 60px;
+            margin-left: 10px;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            nav {
+                padding: 15px 5%;
+            }
+
+            nav .logo img {
+                height: 50px;
+            }
+
+            .hero-section {
+                height: 70vh;
+                min-height: 500px;
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .feature-card.large {
+                grid-row: span 1;
+            }
+
+            .subscribe-content {
+                grid-template-columns: 1fr;
+            }
+
+            .business-content {
+                padding: 30px 20px;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footer-bottom-content {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-content button {
+                padding: 12px 30px;
+            }
+
+            .dropdown button {
+                padding: 10px 20px;
+                font-size: 0.9rem;
+            }
+
+            .impact-grid {
+                grid-template-columns: 1fr;
+            }
+        }

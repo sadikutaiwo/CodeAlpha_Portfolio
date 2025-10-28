@@ -1,0 +1,263 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Work Sans", sans-serif;
+  }
+  
+  .container-center {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+
+  #container-center {
+    height: 50px;
+    max-width: 100%;
+  }
+  
+  /* Flex Header */
+  .flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 95px;
+  }
+  
+  .fa-arrow-left,
+  .fa-x {
+    font-size: 18px;
+    color: gray;
+    margin-bottom: 70px;
+  }
+  
+  .progress {
+    flex-grow: 1;
+    height: 12px;
+    border-radius: 5px;
+    margin: 0 60px;
+    margin-bottom: 70px;
+  }
+  
+  .progress-bar {
+    width: 100%;
+  }
+  
+  /* Headings and Input Sections */
+  .center h1 {
+    font-size: 26px;
+    font-weight: 600;
+    color: rgb(50, 49, 49);
+    transform: scaleY(1.1);
+  }
+  
+  .center,
+  .center2,
+  .center3,
+  .center4,
+  .center5,
+  .center6,
+  .center7,
+  .form-check,
+  .button,
+  .bottom {
+    margin-top: 25px;
+    width: 100%;
+  } 
+
+  .center4 p {
+    margin-bottom: 5px !important;
+  }
+
+  .center5 p {
+    margin-bottom: 5px !important;
+  }
+
+  .center6 p {
+    margin-bottom: 5px !important;
+  }
+
+  .center7 p {
+    margin-bottom: 5px !important;
+  }
+
+  .form input {
+    margin-top: 0px;
+  }
+  
+  .form input,
+  .select_input,
+  .eye input {
+    width: 100%;
+    height: 50px;
+    border: 1px solid rgb(223, 220, 220);
+    border-radius: 4px;
+    padding-left: 15px;
+  }
+  
+  .form:hover input,
+  .form5:hover,
+  .select_input:hover,
+  .eye:hover {
+    border-color: orange;
+  }
+  
+  .form2 {
+    display: flex;
+    gap: 10px;
+    margin-top: 0px;
+  }
+
+  .form3,
+  .form4 {
+    flex: 1;
+    display: flex;
+    padding: 0 15px;
+    height: 50px;
+    border: 1px solid rgb(223, 220, 220);
+    border-radius: 4px;
+  }
+
+  .form3 input,
+  .form4 input {
+    border: none;
+    width: 150px;
+  }
+
+  .form3:hover,
+  .form4:hover {
+    border-color: orange;
+  }
+  
+  .form5 {
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    border: 1px solid rgb(223, 220, 220);
+    height: 50px;
+    width: 100%;
+    border-radius: 4px;
+    padding-left: 15px;
+    margin-top: 0px;
+  }
+  
+  .form5 input {
+    flex: 1;
+    border: none;
+    width: 165%;
+  }
+  
+  .form5 button {
+    background: none;
+    border: none;
+    color: rgb(165, 165, 236);
+    cursor: pointer;
+    font-size: 15px;
+    margin-left: 60px;
+  }
+  
+  .form6 {
+    display: flex;
+    gap: 10px;
+    margin-top: 0px;
+  }  
+  
+  .form7,
+  .form8 {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 15px;
+    height: 55px;
+    border: 1px solid rgb(223, 220, 220);
+    border-radius: 4px;
+  }
+  
+  .form7:hover,
+  .form8:hover {
+    background-color: rgb(244, 218, 170);
+    border-color: orange;
+  }
+  
+  .select_input {
+    width: 100%;
+    height: 50px;
+    padding-left: 13px;
+    border-radius: 4px;
+    margin-top: 0px;
+  }
+  
+  .eye {
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    border: 1px solid rgb(223, 220, 220);
+    border-radius: 4px;
+    height: 50px;
+    margin-top: 0px;
+  }
+  
+  .eye input {
+    flex: 1;
+    border: none;
+    height: 100%;
+  }
+  
+  .fa-eye {
+    cursor: pointer;
+    margin-left: 10px;
+  }
+  
+  .form-check label {
+    font-size: 13px;
+  }
+  
+  .button {
+    margin-top: 40px;
+  }
+  
+  .button button {
+    width: 100%;
+    height: 60px;
+    font-size: 18px;
+    color: rgb(125, 124, 124);
+    background-color: rgb(248, 220, 167);
+  }
+  
+  .button button:hover {
+    color: black;
+    background-color: rgb(252, 180, 47);
+  }
+  
+  .bottom {
+    height: 80px;
+  }
+  
+  .hint-text {
+    font-size: 13px;
+    color: gray;
+    margin-top: 2px;
+  }
+  
+  /* Responsive Layout */
+  @media (max-width: 768px) {
+    .form2 {
+      display: flex;
+      flex-direction: row;
+      gap: 10px;
+    }
+  
+    .form3,
+    .form4 {
+      width: 50%;
+    }
+
+    .form6 {
+      display: grid;
+    }
+  
+    .container-center {
+      padding: 15px;
+    }
+  }
+  

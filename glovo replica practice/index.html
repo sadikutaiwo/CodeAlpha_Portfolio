@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glovo: whatever you order, in minutes!</title>
+    <!-- Glovo icon -->
+    <link rel="icon" type="image/x-icon" href="https://glovoapp.com/favicons/32x32.png">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;400;700;900&display=swap" rel="stylesheet">
+    <!--BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- MDB -->
+    <link rel="stylesheet" href="css/mdb.min.css" />
+    <!-- Style -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Glovo</a>
+            <button class="login-btn">
+                <i class="fas fa-user"></i> Login
+            </button>
+        </div>
+    </nav>
+
+    <!-- Address Prompt -->
+    <div class="address-prompt">
+        <p><small>Enter your address to know <span class="highlight">what's near you</span></small></p>
+        <div class="search-bar">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4.125 8.8648C4.125 4.59333 7.6601 1.125 12 1.125C16.3399 1.125 19.875 4.59333 19.875 8.8648C19.875 10.5107 19.5009 12.2592 18.7689 14.06C18.2011 15.4599 17.4128 16.8999 16.4244 18.3481C15.6945 19.4161 14.9171 20.4011 14.1403 21.282C13.6582 21.8288 13.2272 22.2758 13.036 22.4559C12.7553 22.7279 12.3837 22.875 12 22.875C11.614 22.875 11.2393 22.7269 10.966 22.4587C10.7533 22.2557 10.3387 21.8242 9.85811 21.278C9.08129 20.395 8.30417 19.4086 7.57439 18.3395C6.5875 16.8928 5.79879 15.452 5.23027 14.0531C4.4988 12.2512 4.125 10.5056 4.125 8.8648Z" stroke="#292929" stroke-width="1.5"></path><ellipse cx="12" cy="9.13281" rx="3.75" ry="3.75" stroke="#292929" stroke-width="1.5"></ellipse></svg>
+            <input placeholder="What's your address?" type="text"/>
+            <button><i class="fas fa-location-arrow"></i> Use current location</button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <div class="video-content">
+                <video autoplay loop muted playsinline style="width: 100%; max-width: 400px;">
+                    <source src="video/video.webm" type="video/webm">
+                    <source src="video/video.ogg" type="video/ogg">
+                </video>
+            </div>
+            <div class="text-content">
+                <h1>Food delivery and more</h1>
+                <p>Groceries, shops, pharmacies, anything!</p>
+                <div class="search-bar" style="margin-top: 30px;">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4.125 8.8648C4.125 4.59333 7.6601 1.125 12 1.125C16.3399 1.125 19.875 4.59333 19.875 8.8648C19.875 10.5107 19.5009 12.2592 18.7689 14.06C18.2011 15.4599 17.4128 16.8999 16.4244 18.3481C15.6945 19.4161 14.9171 20.4011 14.1403 21.282C13.6582 21.8288 13.2272 22.2758 13.036 22.4559C12.7553 22.7279 12.3837 22.875 12 22.875C11.614 22.875 11.2393 22.7269 10.966 22.4587C10.7533 22.2557 10.3387 21.8242 9.85811 21.278C9.08129 20.395 8.30417 19.4086 7.57439 18.3395C6.5875 16.8928 5.79879 15.452 5.23027 14.0531C4.4988 12.2512 4.125 10.5056 4.125 8.8648Z" stroke="#292929" stroke-width="1.5"></path><ellipse cx="12" cy="9.13281" rx="3.75" ry="3.75" stroke="#292929" stroke-width="1.5"></ellipse></svg>
+                    <input placeholder="What's your address?" type="text"/>
+                    <button><i class="fas fa-location-arrow"></i> Use current location</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Restaurants Section -->
+    <section class="restaurants-section">
+        <h1>Top restaurants and more in Glovo</h1>
+        <div class="restaurant-grid">
+            <div class="restaurant-item">
+                <img src="img/image.jpg" alt="McDonald's">
+                <h5>McDonald's</h5>
+            </div>
+            <div class="restaurant-item">
+                <img src="img/image2.jpg" alt="KFC">
+                <h5>KFC</h5>
+            </div>
+            <div class="restaurant-item">
+                <img src="img/image3.jpg" alt="BurgerKing">
+                <h5>BurgerKing</h5>
+            </div>
+            <div class="restaurant-item">
+                <img src="img/image4.jpg" alt="Carrefour">
+                <h5>Carrefour</h5>
+            </div>
+            <div class="restaurant-item">
+                <img src="img/image5.jpg" alt="PizzaHut">
+                <h5>PizzaHut</h5>
+            </div>
+            <div class="restaurant-item">
+                <img src="img/image6.jpg" alt="PapaJohn's">
+                <h5>PapaJohn's</h5>
+            </div>
+            <div class="restaurant-item">
+                <img src="img/image7.jpg" alt="Subway">
+                <h5>Subway</h5>
+            </div>
+            <div class="restaurant-item">
+                <img src="img/image8.jpg" alt="TacoBell">
+                <h5>TacoBell</h5>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <h1>Anything delivered</h1>
+        <div class="features-grid">
+            <div class="feature-item">
+                <img src="img/restaurants-opt.svg" alt="Restaurants">
+                <h5>Your city's top restaurants</h5>
+                <p><small>With a great variety of restaurants you can order your favourite food or <span class="highlight-text">explore new restaurants nearby!</span></small></p>
+            </div>
+            <div class="feature-item">
+                <img src="img/delivery-opt.svg" alt="Delivery">
+                <h5>Fast delivery</h5>
+                <p><small>Like a flash! Order or send anything in your city and <span class="highlight-text">receive it in minutes</span></small></p>
+            </div>
+            <div class="feature-item">
+                <img src="img/groceries-opt.svg" alt="Groceries">
+                <h5>Groceries delivery & more</h5>
+                <p><small>Find anything you need! From <span class="highlight-text">supermarkets to shops, pharmacies to florists</span> — if it's in your city order it and receive it.</small></p>
+            </div>
+        </div>
+        <button class="btn-explore">Explore stores around you</button>
+    </section>
+
+    <!-- Countries Section -->
+    <section class="countries-section">
+        <img src="img/countries-opt.svg" alt="Countries" style="margin-bottom: 30px;">
+        <h1>Countries where we deliver</h1>
+        <div class="countries-grid">
+            <button class="country-btn">Spain</button>
+            <button class="country-btn">Italy</button>
+            <button class="country-btn">Ukraine</button>
+            <button class="country-btn">Romania</button>
+            <button class="country-btn">Georgia</button>
+            <button class="country-btn">Portugal</button>
+            <button class="country-btn">Poland</button>
+            <button class="country-btn">Morocco</button>
+            <button class="country-btn">Kazakhstan</button>
+            <button class="country-btn">Croatia</button>
+            <button class="country-btn">Kenya</button>
+            <button class="country-btn">Côte D'Ivoire</button>
+            <button class="country-btn">Serbia</button>
+            <button class="country-btn">Moldova</button>
+            <button class="country-btn">Uganda</button>
+            <button class="country-btn">Kyrgyzstan</button>
+            <button class="country-btn">Bosnia and Herzegovina</button>
+            <button class="country-btn">Bulgaria</button>
+            <button class="country-btn">Ghana</button>
+            <button class="country-btn">Montenegro</button>
+            <button class="country-btn">Slovenia</button>
+            <button class="country-btn">Nigeria</button>
+            <button class="country-btn">Armenia</button>
+            <button class="country-btn">Andorra</button>
+            <button class="country-btn">Tunisia</button>
+        </div>
+    </section>
+
+    <!-- App Section -->
+    <section class="app-section">
+        <div class="app-content">
+            <div class="app-text">
+                <img src="img/download-app-logo-opt.svg" alt="App Logo">
+                <h1>Download the app</h1>
+                <p>Order anything and track it in real time with the Glovo app.</p>
+                <div class="app-buttons">
+                    <a href="#"><img src="img/app-store-button.svg" alt="App Store"></a>
+                    <a href="#"><img src="img/google-play-button.svg" alt="Google Play"></a>
+                </div>
+            </div>
+            <div class="app-image">
+                <img src="img/download-app-desktop-opt.avif" alt="App Preview">
+            </div>
+        </div>
+    </section>
+
+    <!-- Together Section -->
+    <section class="together-section">
+        <img src="img/together-opt.svg" alt="Together" style="margin-bottom: 20px;">
+        <h1>Let's do it together</h1>
+        <div class="together-grid">
+            <div class="together-item">
+                <img src="img/rider-image-opt.png" alt="Rider">
+                <h5>Become a rider</h5>
+                <p><small>Enjoy flexibility, freedom and competitive earnings by delivering through Glovo.</small></p>
+                <button class="btn-register">Register here</button>
+            </div>
+            <div class="together-item">
+                <img src="img/partners-image-opt.png" alt="Partner">
+                <h5>Become a partner</h5>
+                <p><small>Grow with Glovo! Our technology and user base can help you boost sales and unlock new opportunities!</small></p>
+                <button class="btn-register">Register here</button>
+            </div>
+            <div class="together-item">
+                <img src="img/careers-image-opt.png" alt="Careers">
+                <h5>Careers</h5>
+                <p><small>Ready for an exciting new challenge? If you're ambitious, humble, and love working with others, then we want to hear from you!</small></p>
+                <button class="btn-register">Register here</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="https://glovoapp.com/images/glovo-white.svg" alt="Glovo">
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h5>Let's do it together</h5>
+                    <ul>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Glovo for Partners</a></li>
+                        <li><a href="#">Couriers</a></li>
+                        <li><a href="#">Glovo Business</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h5>Links of interest</h5>
+                    <ul>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Glovo Prime</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact us</a></li>
+                        <li><a href="#">Security</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h5>Follow us</h5>
+                    <ul>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">Instagram</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column footer-apps">
+                    <img src="img/app-store-button.svg" alt="App Store">
+                    <img src="img/download-button-new.svg" alt="Google Play">
+                    <ul style="margin-top: 20px;">
+                        <li><a href="#">TERMS & CONDITIONS</a></li>
+                        <li><a href="#">PRIVACY POLICY</a></li>
+                        <li><a href="#">COOKIES POLICY</a></li>
+                        <li><a href="#">COMPLIANCE</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="language-selector">
+                <select>
+                    <option>Български</option>
+                    <option>Bosanski</option>
+                    <option>Català</option>
+                    <option selected>English</option>
+                    <option>Español</option>
+                    <option>Italiano</option>
+                    <option>Polski</option>
+                    <option>Português</option>
+                    <option>Română</option>
+                    <option>Українська</option>
+                </select>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

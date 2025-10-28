@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <!-- Icon -->
+	<link rel="icon" href="images/icons8-portfolio-50.png" type="image/x-icon"/>
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet" 
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+    />
+    <!-- Google Fonts Roboto -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- Style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <h1><span class="span">T</span>AIWO.</h1>
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fas fa-times" onclick="closemenu()"></i>
+                </ul>
+                <i class="fas fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>FRONT-END DEVELOPER</p>
+                <h1>Hi, I'm Sadiku <span>Taiwo</span><br> David From Nigeria</h1>
+            </div>
+        </div>
+    </div>
+
+    <!-- ---about section--- -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/mypic.jpg" alt="">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>I started my journey as a front-end developer in early 2024. 
+                       When I started, I didn't know anything about coding, I was
+                       even confused when I was told about HTML. But with time, I
+                       started learning and practicing more about front-end development.
+                       Now, I can build responsive, user-friendly websites and web applications.
+                    </p>
+                    <div class="tab-titles">
+                        <div class="tab-links active-link" onclick="opentab('skills')">Skills</div>
+                        <div class="tab-links" onclick="opentab('experience')">Experience</div>
+                        <div class="tab-links" onclick="opentab('education')">Education</div>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Web Development</span><br>Building dynamic web applications.</li>
+                            <li><span>Responsive websites</span><br>Optimizing sites for all devices.</li>
+                            <li><span>Github/Git</span><br>Version control and deployment.</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>2024</span><br>HTML,CSS and JAVASCRIPT Training at LASU.</li>
+                            <li><span>2024 - Current</span><br>PHP Training at LASU.</li>
+                            <li><span>2025</span><br>Internship at LASU.</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2023</span><br>Senior Secondary Certificate (WAEC/NECO) - Amazing Grace Academy</li>
+                            <li><span>2020</span><br>Basic Education Certificate Examination (BECE) - Abbot Dayspring School</li>
+                            <li><span>2017</span><br>Primary Education (Common Entrance) - Abbot Dayspring School</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ---services section--- -->
+     <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Service</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Web Design</h2>
+                    <p>Creating functioning and responsive websites using HTML,CSS and JAVASCRIPT,
+                       and also hosting them with a web-based platform like GitHub.
+                    </p>
+                    <a href="#portfolio">Learn more</a>
+                </div>
+            </div>
+        </div>
+     </div>
+
+    <!-- ---portfolio section--- -->
+     <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="images/markus-spiske-1LLh8k2_YFk-unsplash.jpg">
+                    <div class="layer">
+                        <h3>Animated Website</h3>
+                        <p>A visually engaging website featuring smooth animations and transitions.</p>
+                        <a href="animated website/index.html" target="_blank"><i class="fa-solid fa-code"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/markus-spiske-1LLh8k2_YFk-unsplash.jpg">
+                    <div class="layer">
+                        <h3>Calender</h3>
+                        <p>A functional web calendar built using HTML, CSS, and JavaScript.</p>
+                        <a href="calender/index.html" target="_blank"><i class="fa-solid fa-code"></i></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/markus-spiske-1LLh8k2_YFk-unsplash.jpg">
+                    <div class="layer">
+                        <h3>Flutterwave practice</h3>
+                        <p>A front-end replica of Flutterwave’s website.</p>
+                        <a href="flutterwave replica practice/index.html" target="_blank"><i class="fa-solid fa-code"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="work.html" class="btn">See more</a>
+        </div>
+     </div>
+
+     <!-- ---contact section--- -->
+      <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <div class="sub-title">Contact Me</div>
+                    <p>sadikutaiwo832@gmail.com</p>
+                    <p>09038803877</p>
+                    <div class="social-icons">
+                        <a href="https://web.facebook.com/SadikuTaiwoDavid" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/ta.iwo1778/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://x.com/david_taiw69757" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="https://www.linkedin.com/in/taiwo-sadiku-3a05b5387/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                    <a href="docs/Résumé.pdf" download class="btn btn2">Download CV</a>
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message" required></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© Sadiku Taiwo David</p>
+        </div>
+      </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

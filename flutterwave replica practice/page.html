@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Flutterwave Onboarding</title>
+  <link rel="icon" href="img/flutterwave_icon.png" type="image/x-icon" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/mdb.min.css" />
+  <link rel="stylesheet" href="css/style2.css" />
+</head>
+<body>
+  <div class="container-center" id="container-center">
+
+    <div class="flex">
+      <a href="index.html">
+        <i class="fa-solid fa-arrow-left"></i>
+      </a>
+      <div class="progress bg-secondary">
+        <div class="progress-bar bg-warning" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+      </div>
+      <a href="index.html">
+        <i class="fa-solid fa-x"></i>
+      </a>
+    </div>
+    </div>
+
+    <div class="container-center">
+    <div class="center">
+      <h1>Let's get to know you</h1>
+    </div>
+    
+    <div class="center2">
+      <p style="margin-bottom: 5px !important;"><small>Registered business name</small></p>
+      <div class="form">
+        <form><input type="text" id="business-name" name="business-name" placeholder="Nosa Inc."></form>
+      </div>
+      <p class="hint-text"><small>Ensure this name matches the name on your registration certificate.</small></p>
+    </div>
+
+    <div class="center3">
+      <p style="margin-bottom: 5px !important;"><small>First name and Last name</small></p>
+      <form class="form2">
+        <div class="form3">
+          <input type="text" placeholder="John">
+        </div>
+        <div class="form4">
+          <input type="text" placeholder="Doe">
+        </div>
+      </form>      
+      <p class="hint-text"><small>Enter your first and last name as they appear on your government ID</small></p>
+    </div>
+
+    <div class="center4">
+      <p><small>Enter a valid email address</small></p>
+      <div class="form5">
+        <form><input type="text" id="email" name="email" placeholder="name@email.com"></form>
+        <button type="button">VERIFY</button>
+      </div>
+    </div>
+
+    <div class="center5">
+      <p><small>Is your business incorporated with the Corporate Affairs Commission (CAC)?</small></p>
+      <form class="form6">
+        <div class="form7">
+          <label for="Yes">Yes</label>
+          <input type="radio" id="Yes" name="cac_incorporated">
+        </div>
+        <div class="form8">
+          <label for="No">No</label>
+          <input type="radio" id="No" name="cac_incorporated">
+        </div>
+      </form>
+    </div>
+
+    <div class="center6">
+      <p><small>Select business registration type</small></p>
+      <div class="select">
+        <select class="select_input">
+          <option value="" selected disabled>--select an option</option>
+          <option value="SOLE_PROPRIETOR">Sole Proprietorship</option>
+          <option value="LLC">Limited Company</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="center7">
+      <p><small>Choose a password</small></p>
+      <div class="eye">
+        <input type="password">
+        <i class="fa-regular fa-eye"></i>
+      </div>
+    </div>
+
+    <div class="form-check">
+      <input class="form-check-input" type="checkbox" id="flexCheckChecked1" />
+      <label class="form-check-label" for="flexCheckChecked1">
+        I acknowledge that I have read, understood, and agree to be bound by Flutterwave's<br>
+        <span style="color: blue;">Merchant Services Agreement (MSA), Terms and Conditions</span>, and <span style="color: blue;">Privacy Notice</span>.
+      </label>
+    </div>
+
+    <div class="form-check" id="form-check">
+      <input class="form-check-input" type="checkbox" id="flexCheckChecked2" />
+      <label class="form-check-label" for="flexCheckChecked2">
+        I agree to receive updates and promotional offers from Flutterwave.
+      </label>
+    </div>
+
+    <div class="button">
+      <button type="button" class="btn btn-warning btn-lg" data-mdb-ripple-init>Create your account</button>
+    </div>
+
+    <div class="bottom"></div>
+  </div>
+
+  <script type="text/javascript" src="js/mdb.umd.min.js"></script>
+</body>
+</html>

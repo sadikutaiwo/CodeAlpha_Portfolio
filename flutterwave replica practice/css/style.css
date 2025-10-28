@@ -1,0 +1,275 @@
+body {
+    margin: auto;
+    padding: auto;
+    width: 100%;
+}
+
+.progress {
+    height: 12px;
+    width: 70%;
+    border-radius: 5px;
+    margin-left: 50px;
+    margin-top: 10px;
+}
+
+.progress-bar {
+    width: 50%;
+}
+
+img {
+    height: 30px;
+    width: 200px;
+    margin-bottom: 50px;
+    margin-left: 10px;
+}
+
+.flutter2 {
+    display: none;
+}
+
+.flex {
+    display: flex; 
+    padding: 10px;
+}
+
+.fa-solid {
+    margin-left: 50px;
+    margin-top: 5px;
+    font-size: 20px;
+    color: gray;
+}
+
+.left h1 {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+    color: rgb(52, 51, 51);
+}
+
+.left {
+    margin-left: 340px;
+    width: 470px;
+}
+
+.center select {
+    width: 580px;
+    height: 50px;
+    border-color: rgb(223, 220, 220);
+    border-radius: 4px;
+    color: rgb(77, 76, 76);
+    font-size: 14px;
+    padding-left: 13px;
+    margin-top: 0px;
+}
+
+.center p{
+    margin-bottom: 5px !important;
+}
+
+.center:hover select {
+    border-color: orange;
+}
+
+.center {
+    width: 582px;
+    margin-left: 340px;
+    margin-top: 20px;
+}
+
+.flex3 {
+    display: flex;
+    align-items: center;
+    border: 1px solid rgb(215, 213, 213);
+    border-radius: 5px;
+    height: 125px;
+    width: 580px;
+    margin-top: 0px;
+}
+
+.flex3 img {
+    height: 50px;
+    width: 50px;
+    margin-right: 20px;
+    margin-top: 30px;
+}
+
+.block {
+    flex: 1;
+    display: grid;
+}
+
+.form-check-input {
+    align-self: flex-end;
+    margin-bottom: 50px;
+    margin-left: 20px;
+}
+
+#form-check-input {
+    align-self: flex-end;
+    margin-bottom: 40px;
+    margin-left: 170px;
+}
+
+.flex4 {
+    display: flex;
+    align-items: center;
+    border: 1px solid rgb(215, 213, 213);
+    border-radius: 5px;
+    height: 100px;
+    width: 580px;
+    margin-top: 25px;
+}
+
+.flex4 img {
+    height: 50px;
+    width: 50px;
+    margin-right: 20px;
+    margin-top: 30px;
+}
+
+.flex3:hover,
+.flex4:hover {
+  border: 2px solid orange;
+  background-color: #fff8e1;
+  cursor: pointer;
+}
+
+.flex3:hover .form-check-input,
+.flex4:hover .form-check-input {
+  accent-color: orange;
+  border-color: orange;
+  background-color: orange;
+}
+
+.center2 {
+    width: 582px;
+    margin-top: 10px;
+    margin-left: 340px;
+}
+
+.center2 p {
+    margin-bottom: 5px !important;
+}
+
+.button button{
+    width: 580px;
+}
+
+.button {
+    width: 582px;
+    text-align: center;
+    margin-left: 340px;
+    margin-top: 40px;
+}
+
+.btn-lg {
+    font-size: 20px;
+    text-transform: capitalize;
+    font-size: 18px;
+    color: rgb(63, 63, 63);
+    background-color: rgb(250, 202, 111);
+    height: 60px;
+}
+
+.btn-lg:hover {
+    color: black;
+    background-color: rgb(252, 180, 47);
+}
+
+.button p {
+    margin-top: 20px;
+}
+
+.bottom {
+    height: 100px; 
+    width: 582px; 
+    margin-left: 340px; 
+}
+
+/* -------------------
+   RESPONSIVE STYLES
+--------------------*/
+@media (max-width: 768px) {
+    .flutter {
+    display: none;
+}
+    .flutter2 {
+    display: flex;
+    height: 30px;
+    width: 50px;
+}
+.left h1 {
+    font-size: 28px;
+    line-height: 32px;
+    font-weight: 700;
+    font-style: normal;
+    color: rgb(51, 51, 51);
+}
+
+.left {
+    margin: auto;
+    width: 300px;
+}
+.center select {
+    width: 300px;
+}
+.center {
+    width: 300px;
+    margin: auto;
+}
+.center2 {
+    margin: auto;
+    padding-top: 30px;
+}
+.center2 p {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19px;
+    color: rgb(51, 51, 51);
+}
+.flex3, .flex4,
+.center2 {
+    width: 300px;
+}
+.flex3 img {
+    margin-top: 45px;
+}
+.flex4 img {
+    margin-top: 40px;
+}
+.block h6 {
+    font-style: normal;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 24px;
+    color: rgb(51, 51, 51);
+}
+.block p {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: rgb(79, 79, 79);
+}
+#form-check-input {
+    margin-bottom: 40px;
+    margin-left: 20px;
+}
+.button button{
+    width:300px;
+}
+.button {
+    width: 300px;
+    margin: auto;
+    padding-top: 40px;
+}
+.bottom {
+    height: 100px; 
+    width: 300px; 
+    margin: auto;
+}
+}
+
+@media (max-width: 480px) { 
+}

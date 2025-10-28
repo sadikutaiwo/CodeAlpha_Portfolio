@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="icon" type="image/png" href="image/icons8-currency-exchange-50.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Currency Converter</h1>
+        <p>USD to other currency</p>
+        <input type="number" id="input" placeholder="Enter USD"><br><br>
+        <button type="button" onclick="convertCurrency()">Convert</button><br><br>
+        <div class="results">
+            <p id="demo"></p>
+            <p id="demo2"></p>
+            <p id="demo3"></p>
+            <p id="demo4"></p>
+        </div>
+        
+        <div class="csv-section">
+            <h3>Export to CSV</h3>
+            <p>After converting, click below to download results as CSV file:</p>
+            <button type="button" class="csv-button" onclick="exportToCSV()" id="csvButton" disabled>
+                Download CSV
+            </button>
+        </div>
+        
+        <br><br>
+        <a href="index.html">Click here to convert NGN to other currency</a>
+    </div>
+    <script src="js/dollar.js"></script>    
+</body>
+</html>
